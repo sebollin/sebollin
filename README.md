@@ -39,9 +39,10 @@ antes que una respuesta cómoda.
 > 2008. I analyse cash-transfer data at the Ministry of Social Development,
 > as a UNFPA consultant, and build dashboards at Universidad de la República.
 > Two of my R packages are on CRAN: `lupa`, for auditable data quality, and
-> `bigbang`, for meta-packages that work offline. I co-author `geouy`, archived
-> in 2025 and now back under CRAN review, and I have proposed fixes to the
-> Python library `ftfy`. → **[Full profile in English](README.en.md)**
+> `bigbang`, which bundles a team's packages into one metapackage that knows
+> its own installation order. I co-author `geouy`, archived in 2025 and now
+> back under CRAN review, and I have proposed fixes to the Python library
+> `ftfy`. → **[Full profile in English](README.en.md)**
 
 ---
 
@@ -86,10 +87,12 @@ install.packages("lupa")
 
 ### [bigbang](https://github.com/sebollin/bigbang) <a href="https://sebollin.github.io/bigbang/"><img src="https://raw.githubusercontent.com/sebollin/bigbang/main/man/figures/logo.png" align="right" height="100" alt="logo de bigbang" /></a>
 
-**En CRAN.** Arma metapaquetes estilo *tidyverse* a partir de paquetes locales
-(`.tar.gz` / `.zip`). Pensado para equipos detrás de un firewall
-institucional: funciona sin internet. La idea surgió de mi trabajo en DINTAD,
-pero es un proyecto personal, desarrollado por fuera del MIDES.
+**En CRAN.** Junta los paquetes de R de tu equipo en un solo metapaquete, al
+estilo *tidyverse*, que sabe en qué orden instalarse. Los componentes no
+necesitan estar publicados en un repositorio, y el instalador agrega los que
+faltan y, por omisión, actualiza solo los que traen una versión más nueva. La
+idea surgió de mi trabajo en DINTAD, pero es un proyecto personal, desarrollado
+por fuera del MIDES.
 
 ```r
 install.packages("bigbang")

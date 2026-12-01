@@ -39,9 +39,9 @@ than a comfortable answer.
 > en 2008. Analizo los datos de las transferencias monetarias en el
 > Ministerio de Desarrollo Social, como consultor de UNFPA, y hago tableros en la
 > Universidad de la República. Tengo dos paquetes de R en CRAN: `lupa`, para la
-> calidad de datos auditable, y `bigbang`, para metapaquetes que funcionan sin
-> internet. Soy coautor de `geouy`, archivado en 2025 y otra vez en revisión en
-> CRAN, y propuse arreglos a la biblioteca de Python `ftfy`. → **[Perfil completo en español](README.md)**
+> calidad de datos auditable, y `bigbang`, que junta los paquetes de un equipo
+> en un metapaquete que sabe en qué orden instalarse. Soy coautor de `geouy`,
+> archivado en 2025 y otra vez en revisión en CRAN, y propuse arreglos a la biblioteca de Python `ftfy`. → **[Perfil completo en español](README.md)**
 
 ---
 
@@ -86,10 +86,11 @@ install.packages("lupa")
 
 ### [bigbang](https://github.com/sebollin/bigbang) <a href="https://sebollin.github.io/bigbang/"><img src="https://raw.githubusercontent.com/sebollin/bigbang/main/man/figures/logo.png" align="right" height="100" alt="bigbang logo" /></a>
 
-**On CRAN.** Builds *tidyverse*-style meta-packages from local package archives
-(`.tar.gz` / `.zip`). Made for teams behind an institutional firewall: it works
-offline. The idea grew out of my work at DINTAD, but bigbang is a personal
-project, developed outside the ministry.
+**On CRAN.** Bundles your team's R packages into one *tidyverse*-style
+metapackage that knows its own installation order. The components need no
+repository, and the installer adds the missing ones and, by default, upgrades
+only those with a newer bundled version. The idea grew out of my work at
+DINTAD, but bigbang is a personal project, developed outside the ministry.
 
 ```r
 install.packages("bigbang")
