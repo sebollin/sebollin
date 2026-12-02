@@ -90,9 +90,7 @@ install.packages("lupa")
 **En CRAN.** Junta los paquetes de R de tu equipo en un solo metapaquete, al
 estilo *tidyverse*, que sabe en qué orden instalarse. Los componentes no
 necesitan estar publicados en un repositorio, y el instalador agrega los que
-faltan y, por omisión, actualiza solo los que traen una versión más nueva. La
-idea surgió de mi trabajo en DINTAD, pero es un proyecto personal, desarrollado
-por fuera del MIDES.
+faltan y, por omisión, actualiza solo los que traen una versión más nueva.
 
 ```r
 install.packages("bigbang")

@@ -89,8 +89,7 @@ install.packages("lupa")
 **On CRAN.** Bundles your team's R packages into one *tidyverse*-style
 metapackage that knows its own installation order. The components need no
 repository, and the installer adds the missing ones and, by default, upgrades
-only those with a newer bundled version. The idea grew out of my work at
-DINTAD, but bigbang is a personal project, developed outside the ministry.
+only those with a newer bundled version.
 
 ```r
 install.packages("bigbang")
